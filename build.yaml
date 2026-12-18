@@ -1,0 +1,5 @@
+# Isar reads the fields freezed generates, so freezed must run first.
+global_options:
+  freezed:
+    runs_before:
+      - isar_plus:isar_generator
