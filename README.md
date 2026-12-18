@@ -1,6 +1,8 @@
 # Field Log
 
-[Watch the 58-second iPhone simulator demo](docs/field-log.mp4)
+https://github.com/user-attachments/assets/e7f150c5-a2e7-4a0c-842c-e13fe0c559fa
+
+[Download the 58-second iPhone simulator demo](docs/field-log.mp4)
 
 A Flutter app for recording shop visits without a signal. Tap the pin on a visit card to keep it at the top of the current day or search results. Tap again to unpin. Pinned and unpinned groups each show the newest visits first. Pins are saved locally per profile. Shop and outcome are required. Notes, photos and coordinates are optional.
 
